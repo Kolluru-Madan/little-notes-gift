@@ -1,4 +1,4 @@
-# Little Notes — Kolluru kosam
+# Little Notes — Venkata Ramana kosam
 
 A tiny Telugu gift app with mood-based notes, a surprise button, favorites, a custom message, and shareable personalized links.
 
